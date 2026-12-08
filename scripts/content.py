@@ -134,6 +134,6 @@ def experience():
 def footer():
     b = [f'<rect x="{L}" y="8" width="{R - L}" height="1.5" class="slm"/>',
          f'<circle cx="{L + 8}" cy="40" r="4" class="acf pulse"/>',
-         T(L + 24, 44, "tristangautama.xyz", "sb", 13.5, "fg"),
+         T(L + 24, 44, "tristangautama.info", "sb", 13.5, "fg"),
          T(R, 44, f"Jakarta, Indonesia · © {D.SNAPSHOT.year}", "m", 11, "mu", "end")]
-    return svg(W, 64, "\n".join(b), "tristangautama.xyz, Jakarta, Indonesia")
+    return svg(W, 64, "\n".join(b), "tristangautama.info, Jakarta, Indonesia")
